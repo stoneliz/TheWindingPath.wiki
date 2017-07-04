@@ -13,7 +13,7 @@ Development Staging Server
 Project Proposal  
 Project Schedule  
 
-**Week Three(7/10-7/14)	**  
+**Week Three(7/10-7/14)**  
 Information Archtecture  
 Set Up Wordpress and Github  
 
