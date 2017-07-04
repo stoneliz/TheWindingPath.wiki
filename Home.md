@@ -3,12 +3,10 @@ Kyrrah Nork
 kyrrahnork@gmail.com
 206.605.0508
 
-**Week One(6/26-6/30)**	
-Client Interview
-
-Client Staging Area
-
-Development Staging Server
+**Week One(6/26-6/30)**  
+Client Interview  
+Client Staging Area  
+Development Staging Server  
 
 
 **Week Two(7/3-7/7)**	
