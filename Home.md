@@ -1,7 +1,7 @@
-# The Winding Path
-Kyrrah Nork
-kyrrahnork@gmail.com
-206.605.0508
+# The Winding Path  
+Kyrrah Nork  
+kyrrahnork@gmail.com  
+206.605.0508  
 
 **Week One(6/26-6/30)**  
 Client Interview  
