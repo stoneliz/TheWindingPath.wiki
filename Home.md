@@ -6,5 +6,27 @@ kyrrahnork@gmail.com
 Design Team: [Tomomi Matsuzaki](tomomi.523@gmail.com) & [Trang Pham](trangpham1992@gmail.com)  
 Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@seattlecentral.edu) & [Liz Stone](stoneliz@hotmail.com)
 
-[Client Survey](https://docs.google.com/document/d/1_Viky7J179YUAauOTs1OEpjFJMNmpYpD38WQE-74lOA/edit)
+## Week One(6/26-6/30)	
+[Client Interview](https://docs.google.com/document/d/1_Viky7J179YUAauOTs1OEpjFJMNmpYpD38WQE-74lOA/edit)  
+[Client Staging Area](http://tomomim.com/web210/stagingarea/)
+[Development Staging Server](https://www.phagens.com/web210/)    
+## Week Two(7/3-7/7)  	
+[Project Proposal](https://docs.google.com/document/d/1gWptznZSxFValUS7Gy0H0Vwji3BkCSegAoauBeNQi2E/edit)
+[Project Schedule](https://docs.google.com/document/d/1O22ngcXXYjSL7hDkviwuovxL5_P7IOW7ZRp21uo0DdQ/edit)
+## Week Three(7/10-7/14)	
+Information Architecture
+Set Up Wordpress and [Github](https://github.com/stoneliz/TheWindingPath/wiki )
+## Week Four(7/17-7/21)	
+Wireframes
+Create Wordpress Content and Menu
+## Week Five(7/24-7/28)	
+Visual Design Studies
+Wordpress Theme Creation
+## Week Six(7/31-8/4)	
+Design Specification
+Visual Asset
+Visual Design Implementation & Development
+## Week Seven(8/7-8/11)  
 
+## Week Eight(8/14-8/18)  	
+Final Presentation  
