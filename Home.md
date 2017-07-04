@@ -5,8 +5,11 @@ kyrrahnork@gmail.com
 
 **Week One(6/26-6/30)**	
 Client Interview
+
 Client Staging Area
+
 Development Staging Server
+
 
 **Week Two(7/3-7/7)**	
 Project Proposal
