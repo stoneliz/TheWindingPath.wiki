@@ -8,8 +8,7 @@ Client Interview
 Client Staging Area  
 Development Staging Server  
 
-
-**Week Two(7/3-7/7)**    	
+**Week Two(7/3-7/7)**  
 Project Proposal    
 Project Schedule  
 
@@ -21,7 +20,7 @@ Set Up Wordpress and Github
 Wireframes    
 Create Wordpress Content and Menu   
 
-**Week Five(7/24-7/28)**    	
+**Week Five(7/24-7/28)**  
 Visual Design Studies    
 Wordpress Theme Creation    
 
