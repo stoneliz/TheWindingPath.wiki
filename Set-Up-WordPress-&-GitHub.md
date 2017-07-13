@@ -1,6 +1,10 @@
 [Tutorial Of Transferring Files using SSH and SCP](http://eddmann.com/posts/transferring-files-using-ssh-and-scp/)
 
 [Tutorial Of Git on the Server - Setting Up the Server](https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server)
+
+## Team Environment Set Up
+![Team Set Up](https://github.com/stoneliz/TheWindingPath/blob/master/Team%20Environment%20Set%20Up.PNG)
+
 ## Identity SSH key on Gitbash
 ![Identity SSH key on Gitbash](https://github.com/stoneliz/TheWindingPath/blob/master/identitySSHkey.PNG)
 
