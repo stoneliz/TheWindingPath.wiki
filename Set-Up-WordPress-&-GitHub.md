@@ -1,2 +1,5 @@
-http://www.phagens.com/web210/HelloTestFile.html
-http://www.phagens.com/web210/The_Winding_Path/HelloTestFile.html
+[Transferring Files using SSH and SCP](http://eddmann.com/posts/transferring-files-using-ssh-and-scp/)
+
+[Git on the Server - Setting Up the Server](https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server)
+
+Adding 
