@@ -9,11 +9,13 @@
 
 ## TOP-DOWN Perspective: (Trang)
 	
-     In this section we are analysing the organization's current web site comparing the sitemap from a TOP-DOWN perspective. This exercise helps us looking at the sitemap from the client’s perspective. We have also taken into consideration the design process initiated from the organization's Communication Brief with the current site structure.
+     In this section we are analyzing the organization's current web site comparing the sitemap from a TOP-DOWN perspective. This exercise helps us looking at the sitemap from the client’s perspective. We have also taken into consideration the design process initiated from the organization's Communication Brief with the current site structure.
 
-     The client’s business priority is to navigate individuals reentering society after being incarcerated towards an educational, training, or employment service provided by Seattle Central College. The first goal of the organization  is to increase the number of enrollments through the re-entry program. Secondly, the organization wanted to provide resources for those individuals seeking assistance outside the scope of the services provided by seattle central. Finally, the organization would like to have a means for individuals or organizations contribute to the mission.
+     The client’s business priority is to navigate individuals reentering society after being incarcerated towards an educational, training, or employment service provided by Seattle Central College. The first goal of the organization  is to increase the number of enrollments through the re-entry program. Secondly, the organization wanted to provide resources for those individuals seeking assistance outside the scope of the services provided by Seattle Central. Finally, the organization would like to have a means for individuals or organizations contribute to the mission.
 
-## Current Sitemap: (Tomomi will restyle this sitemap to tile in with the new sitemap)
+
+## Current Sitemap: (Tomomi will restyle this sitemap to tile in with the new sitemap)
+
 ![sitemap](https://github.com/stoneliz/TheWindingPath/blob/master/sitemap.png)
 
 ## BOTTOM-UP perspective: (Tomomi)
