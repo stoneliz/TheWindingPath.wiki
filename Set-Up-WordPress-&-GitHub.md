@@ -2,6 +2,8 @@
 
 [Tutorial Of Git on the Server - Setting Up the Server](https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server)
 
+[Generating a SSH key to GitHub using Puttyen on Windows](https://www.youtube.com/watch?v=jyjHZ5OKOzY)
+
 ## Team Environment Set Up
 ![Team Set Up](https://github.com/stoneliz/TheWindingPath/blob/master/Team%20Environment%20Set%20Up.PNG)
 
