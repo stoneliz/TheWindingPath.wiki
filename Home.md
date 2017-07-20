@@ -19,7 +19,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 [Set Up Wordpress and Github](https://github.com/stoneliz/TheWindingPath/wiki/Set-Up-WordPress-&-GitHub)  
 ## Week Four(7/17-7/21)	
 [Wireframes](https://github.com/stoneliz/TheWindingPath/wiki/Wireframes)  
-Create Wordpress Content and Menu  
+[Create Wordpress Content and Menu System ] (https://www.phagens.com/web210/)  
 ## Week Five(7/24-7/28)	
 Visual Design Studies  
 Wordpress Theme Creation  
