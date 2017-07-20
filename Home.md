@@ -16,7 +16,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 ## Week Three(7/10-7/14)	
  [Information Architecture](https://github.com/stoneliz/TheWindingPath/wiki/Information-Architecture) 
 
-[Set Up Wordpress and Github](https://github.com/stoneliz/TheWindingPath/wiki )  
+[Set Up Wordpress and Github](https://github.com/stoneliz/TheWindingPath/wiki/Set-Up-WordPress-&-GitHub)  
 ## Week Four(7/17-7/21)	
 [Wireframes](https://github.com/stoneliz/TheWindingPath/wiki/Wireframes)  
 Create Wordpress Content and Menu  
