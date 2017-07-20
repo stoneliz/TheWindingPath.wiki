@@ -24,7 +24,7 @@ Visual Design Studies
 Wordpress Theme Creation  
 ## Week Six(7/31-8/4)	
 Design Specification  
-Visual Asset  
+  
 Visual Design Implementation & Development  
 ## Week Seven(8/7-8/11)  
 Continue working on final site  
