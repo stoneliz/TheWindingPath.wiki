@@ -14,7 +14,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 [Project Proposal](https://docs.google.com/document/d/1gWptznZSxFValUS7Gy0H0Vwji3BkCSegAoauBeNQi2E/edit)  
 [Project Schedule](https://docs.google.com/document/d/1O22ngcXXYjSL7hDkviwuovxL5_P7IOW7ZRp21uo0DdQ/edit)  
 ## Week Three(7/10-7/14)	
-Information Architecture  
+Information Architecture [Github](https://github.com/stoneliz/TheWindingPath/wiki/Information-Architecture) 
 Set Up Wordpress and [Github](https://github.com/stoneliz/TheWindingPath/wiki )  
 ## Week Four(7/17-7/21)	
 [Wireframes](https://github.com/stoneliz/TheWindingPath/wiki/Wireframes)  
