@@ -22,8 +22,9 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 
 [Create WordPress Content & Menu System](https://www.phagens.com/web210/)  
 ## Week Five(7/24-7/28)	
-Visual Design Studies  
-Wordpress Theme Creation  
+[Visual Design Studies](https://github.com/stoneliz/TheWindingPath/wiki/Visual-Design-Studies)  
+[Wordpress Theme Creation](https://github.com/stoneliz/TheWindingPath/wiki/Wordpress-Theme-Creation)
+  
 ## Week Six(7/31-8/4)	
 Design Specification  
   
