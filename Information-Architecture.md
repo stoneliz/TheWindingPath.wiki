@@ -45,7 +45,8 @@ Collect all the questions they have and what they want to know about this organi
 1. What are the Scholarships/Grants available?
 
 ## Affinity Diagram
-![cardsorting](https://github.com/stoneliz/TheWindingPath/blob/master/cardsorting.PNG)
+![cardsorting](https://github.com/stoneliz/TheWindingPath/blob/master/images/cardsorting1.jpg)
+![cardsorting](https://github.com/stoneliz/TheWindingPath/blob/master/images/cardsorting2.jpg)
 
 The second step is sorting those question based on categories from Top-Down perspective. It is also important to come up with the best naming for the navigation bar so that the users can find the information as soon as they can.
 
@@ -58,4 +59,4 @@ We also put all the great questions people might be asking when it come to these
 Below is the new sitemap we came up with using TOP-DOWN and BOTTOM-UP system:
 
 ## New Site Map
-![newsitemap](https://github.com/stoneliz/TheWindingPath/blob/master/newsitemap.PNG)
+![newsitemap](https://github.com/stoneliz/TheWindingPath/blob/master/images/newsitemap.png)
