@@ -7,7 +7,7 @@ Design Team: [Tomomi Matsuzaki](tomomi.523@gmail.com) & [Trang Pham](trangpham19
 Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@seattlecentral.edu) & [Liz Stone](stoneliz@hotmail.com)
 
 ## Week One(6/26-6/30)	
-[Client Interview](https://docs.google.com/document/d/1_Viky7J179YUAauOTs1OEpjFJMNmpYpD38WQE-74lOA/edit)  
+[Client Interview](https://github.com/stoneliz/TheWindingPath/wiki/Client-Interview)  
 [Client Staging Area](http://tomomim.com/web210/stagingarea/)  
 [Development Staging Server](https://www.phagens.com/web210/)  
 ## Week Two(7/3-7/7)  	
