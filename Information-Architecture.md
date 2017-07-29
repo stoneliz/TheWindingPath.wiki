@@ -49,9 +49,6 @@ Collect all the questions they have and what they want to know about this organi
 
 The second step is sorting those question based on categories from Top-Down perspective. It is also important to come up with the best naming for the navigation bar so that the users can find the information as soon as they can.
 
-## New Site Map
-![newsitemap](https://github.com/stoneliz/TheWindingPath/blob/master/newsitemap.PNG)
-
 ## Results & Conclusion: 
 
 During the group study, we had a hard time organizing the services. There are many services to be put under the same tab. We have decided to split them in two main tab, services that will be provided by the navigator and other resources that is outsourced. Currently these resources are broken into tabs like housing, jobs, foods, etc. We were also debating if we should break these into county tabs if there are enough resources gathered for each county. 	
@@ -59,3 +56,6 @@ During the group study, we had a hard time organizing the services. There are ma
 We also put all the great questions people might be asking when it come to these services under Getting Started. While discussing we also thought of a list of navigators that are available at other schools might be helpful. This will be available under a list or on our dynamic map which our developer will be working on.
 
 Below is the new sitemap we came up with using TOP-DOWN and BOTTOM-UP system:
+
+## New Site Map
+![newsitemap](https://github.com/stoneliz/TheWindingPath/blob/master/newsitemap.PNG)
