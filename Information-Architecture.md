@@ -11,7 +11,7 @@ The client’s business priority is to navigate individuals reentering society a
 ![sitemap](https://github.com/stoneliz/TheWindingPath/blob/master/images/oldSiteMap.PNG)
 
 ## BOTTOM-UP perspective: 
-    Bottom-UP analyzation will help us know what kind of information the users expect from this website and organize those information effectively. The users will not come back to the website if they cannot find the information they need and if it takes too long to find them, therefore it's going to be a key to boost the usability of the website through bottom-up perspective.
+Bottom-UP analyzation will help us know what kind of information the users expect from this website and organize those information effectively. The users will not come back to the website if they cannot find the information they need and if it takes too long to find them, therefore it's going to be a key to boost the usability of the website through bottom-up perspective.
 
 ### What is Users/Audience Questions?
 
