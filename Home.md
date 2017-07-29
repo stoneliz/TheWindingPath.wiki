@@ -8,7 +8,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 
 ## Week One(6/26-6/30)	
 [Client Interview](https://github.com/stoneliz/TheWindingPath/wiki/Client-Interview)  
-[Client Staging Area](http://tomomim.com/web210/stagingarea/)  
+[Client Staging Area](https://github.com/stoneliz/TheWindingPath/wiki)  
 [Development Staging Server](https://www.phagens.com/web210/)  
 ## Week Two(7/3-7/7)  	
 [Project Proposal](https://docs.google.com/document/d/1gWptznZSxFValUS7Gy0H0Vwji3BkCSegAoauBeNQi2E/edit)  
