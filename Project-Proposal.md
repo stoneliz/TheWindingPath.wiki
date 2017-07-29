@@ -82,6 +82,7 @@ The Client, will adhere to responsibilities for the project described as follows
 2. The Client is to understand that this is a class project that is being worked on by students as a learning experience. A reasonable attempt will be made by both instructors of the class and students enrolled in the class to complete the project in a professional and timely manner. However, Seattle Central Community College cannot guarantee nor be responsible for the quality of work produced in this class.
 
 **Project Approval**
+
 By signing this document, this Project Proposal is agreed upon  by the Client and Web Team.
 
 Name: _________________________________ Date: ______________
