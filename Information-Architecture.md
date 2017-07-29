@@ -1,24 +1,16 @@
-# Information Architecture 
-### The Winding Path
-### Client Contact: Kyrrah Nork
-### eMail: kyrrahnork@gmail.com
-### Phone: 206-605-0508
-### Web Team: Piano Hagens, Tomomi Matsuzaki, Liz Stone, Trang Pham, Sicheng Zhu
+Before start building the site, it is important to figure out the page layout. The layout needs to be informative and make most logical sense to the user from both top-down and bottom-up perspective
 
-     Before start building the site, it is important to figure out the page layout. The layout needs to be informative and make most logical sense to the user from both top-down and bottom-up perspective
-
-## TOP-DOWN Perspective: (Trang)
+## TOP-DOWN Perspective:
 	
-     In this section we are analyzing the organization's current web site comparing the sitemap from a TOP-DOWN perspective. This exercise helps us looking at the sitemap from the client’s perspective. We have also taken into consideration the design process initiated from the organization's Communication Brief with the current site structure.
+In this section we are analyzing the organization's current web site comparing the sitemap from a TOP-DOWN perspective. This exercise helps us looking at the sitemap from the client’s perspective. We have also taken into consideration the design process initiated from the organization's Communication Brief with the current site structure.
 
-     The client’s business priority is to navigate individuals reentering society after being incarcerated towards an educational, training, or employment service provided by Seattle Central College. The first goal of the organization  is to increase the number of enrollments through the re-entry program. Secondly, the organization wanted to provide resources for those individuals seeking assistance outside the scope of the services provided by Seattle Central. Finally, the organization would like to have a means for individuals or organizations contribute to the mission.
+The client’s business priority is to navigate individuals reentering society after being incarcerated towards an educational, training, or employment service provided by Seattle Central College. The first goal of the organization  is to increase the number of enrollments through the re-entry program. Secondly, the organization wanted to provide resources for those individuals seeking assistance outside the scope of the services provided by Seattle Central. Finally, the organization would like to have a means for individuals or organizations contribute to the mission.
 
-
-## Current Sitemap: (Tomomi will restyle this sitemap to tile in with the new sitemap)
+## Current Sitemap: 
 
 ![sitemap](https://github.com/stoneliz/TheWindingPath/blob/master/images/oldSiteMap.PNG)
 
-## BOTTOM-UP perspective: (Tomomi)
+## BOTTOM-UP perspective: 
     Bottom-UP analyzation will help us know what kind of information the users expect from this website and organize those information effectively. The users will not come back to the website if they cannot find the information they need and if it takes too long to find them, therefore it's going to be a key to boost the usability of the website through bottom-up perspective.
 
 ### What is Users/Audience Questions?
@@ -60,7 +52,7 @@ The second step is sorting those question based on categories from Top-Down pers
 ## New Site Map
 ![newsitemap](https://github.com/stoneliz/TheWindingPath/blob/master/newsitemap.PNG)
 
-## Results & Conclusion: (Trang)
+## Results & Conclusion: 
 
 During the group study, we had a hard time organizing the services. There are many services to be put under the same tab. We have decided to split them in two main tab, services that will be provided by the navigator and other resources that is outsourced. Currently these resources are broken into tabs like housing, jobs, foods, etc. We were also debating if we should break these into county tabs if there are enough resources gathered for each county. 	
 
