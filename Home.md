@@ -26,7 +26,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 [Wordpress Theme Creation](https://www.phagens.com/web210/)
   
 ## Week Six(7/31-8/4)	
-Design Specification  
+[Design Specifications](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications)  
   
 Visual Design Implementation & Development  
 ## Week Seven(8/7-8/11)  
