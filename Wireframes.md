@@ -1,4 +1,4 @@
-[WordPress Prototype Theme Creation _ Wireframes](https://www.phagens.com/web210/wireframe/)
+[WordPress Prototype Theme Creation _ Wireframe (https://www.phagens.com/web210/wireframe/)
 ## HOMEPAGE
 ### Desktop
 ![homepage-desktop](https://github.com/stoneliz/TheWindingPath/blob/master/images/homepage-desktop.png)
