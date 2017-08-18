@@ -28,7 +28,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
 ## Week Six(7/31-8/4)	
 [Design Specifications](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications)  
   
-Visual Design Implementation & Development  
+[Visual Design Implementation & Development](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications) 
 ## Week Seven(8/7-8/11)  
 
 [Continue working on final site](https://www.phagens.com/web210/)  
