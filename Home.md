@@ -30,6 +30,7 @@ Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@
   
 Visual Design Implementation & Development  
 ## Week Seven(8/7-8/11)  
-Continue working on final site  
+
+[Continue working on final site](https://www.phagens.com/web210/)  
 ## Week Eight(8/14-8/18)  	
 [Final Protosite](https://github.com/stoneliz/TheWindingPath/blob/master/assignment-documents/The%20Winding%20Path%20-%20Information%20Architecture.pdf)  
